@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Backend runtime data (auto-created)
+backend/data/chroma/
+backend/data/memory.db
+backend/data/index_state.json
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
