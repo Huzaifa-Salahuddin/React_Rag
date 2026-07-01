@@ -2,6 +2,8 @@
 __pycache__/
 *.pyc
 .venv/
+app/
+backend/app/
 
 # Backend runtime data (auto-created)
 backend/data/chroma/
